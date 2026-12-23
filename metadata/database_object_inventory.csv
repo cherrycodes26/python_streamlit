@@ -1,0 +1,52 @@
+SchemaName,ObjectName,ObjectType,ObjectDescription
+DaxBook,Channel,V ,VIEW
+DaxBook,Currency,V ,VIEW
+DaxBook,Customer,V ,VIEW
+DaxBook,Date,V ,VIEW
+DaxBook,Delivery Date,V ,VIEW
+DaxBook,Due Date,V ,VIEW
+DaxBook,Employee,V ,VIEW
+DaxBook,ExchangeRate,V ,VIEW
+DaxBook,Inventory,V ,VIEW
+DaxBook,Order Date,V ,VIEW
+DaxBook,Product,V ,VIEW
+DaxBook,Product Category,V ,VIEW
+DaxBook,Product Subcategory,V ,VIEW
+DaxBook,Promotion,V ,VIEW
+DaxBook,Sales,V ,VIEW
+DaxBook,Store,V ,VIEW
+DaxBook,Store Sales,V ,VIEW
+DaxBook_Config,FilterRatio,V ,VIEW
+dbo,DimAccount,U ,USER_TABLE
+dbo,DimChannel,U ,USER_TABLE
+dbo,DimCurrency,U ,USER_TABLE
+dbo,DimCustomer,U ,USER_TABLE
+dbo,DimDate,U ,USER_TABLE
+dbo,DimEmployee,U ,USER_TABLE
+dbo,DimEntity,U ,USER_TABLE
+dbo,DimGeography,U ,USER_TABLE
+dbo,DimMachine,U ,USER_TABLE
+dbo,DimOutage,U ,USER_TABLE
+dbo,DimProduct,U ,USER_TABLE
+dbo,DimProductCategory,U ,USER_TABLE
+dbo,DimProductSubcategory,U ,USER_TABLE
+dbo,DimPromotion,U ,USER_TABLE
+dbo,DimSalesTerritory,U ,USER_TABLE
+dbo,DimScenario,U ,USER_TABLE
+dbo,DimStore,U ,USER_TABLE
+dbo,FactExchangeRate,U ,USER_TABLE
+dbo,FactInventory,U ,USER_TABLE
+dbo,FactITMachine,U ,USER_TABLE
+dbo,FactITSLA,U ,USER_TABLE
+dbo,FactOnlineSales,U ,USER_TABLE
+dbo,FactSales,U ,USER_TABLE
+dbo,FactSalesQuota,U ,USER_TABLE
+dbo,FactStrategyPlan,U ,USER_TABLE
+dbo,Sales_persisted,U ,USER_TABLE
+dbo,sysdiagrams,U ,USER_TABLE
+dbo,V_Customer,V ,VIEW
+dbo,V_CustomerOrders,V ,VIEW
+dbo,V_CustomerPromotion,V ,VIEW
+dbo,V_OnlineSalesOrder,V ,VIEW
+dbo,V_OnlineSalesOrderDetail,V ,VIEW
+dbo,V_ProductForecast,V ,VIEW

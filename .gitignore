@@ -1,16 +1,25 @@
-# Python cache
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
 
 # Virtual environments
-.venv/
 venv/
+.venv/
+env/
 
-# Environment variables
+# Environment variables and secrets
 .env
+.env.*
 
-# Jupyter checkpoints
+# IDE
+.vscode/
+
+# Jupyter
 .ipynb_checkpoints/
 
-# VS Code
-.vscode/
+# Logs
+*.log
+
+# Temporary files
+*.tmp

@@ -1,0 +1,632 @@
+TABLE_SCHEMA,TABLE_NAME,COLUMN_NAME,DATA_TYPE,IS_NULLABLE,ORDINAL_POSITION
+DaxBook,Channel,ChannelKey,int,NO,1
+DaxBook,Channel,Channel Code,nvarchar,NO,2
+DaxBook,Channel,Channel,nvarchar,YES,3
+DaxBook,Currency,CurrencyKey,int,NO,1
+DaxBook,Currency,Currency Code,nvarchar,NO,2
+DaxBook,Currency,Currency,nvarchar,NO,3
+DaxBook,Customer,CustomerKey,int,NO,1
+DaxBook,Customer,GeographyKey,int,NO,2
+DaxBook,Customer,Customer Code,nvarchar,NO,3
+DaxBook,Customer,Title,nvarchar,YES,4
+DaxBook,Customer,Name,nvarchar,YES,5
+DaxBook,Customer,Birth Date,date,YES,6
+DaxBook,Customer,Marital Status,nchar,YES,7
+DaxBook,Customer,Gender,nvarchar,YES,8
+DaxBook,Customer,Yearly Income,money,YES,9
+DaxBook,Customer,Total Children,tinyint,YES,10
+DaxBook,Customer,Children At Home,tinyint,YES,11
+DaxBook,Customer,Education,nvarchar,YES,12
+DaxBook,Customer,Occupation,nvarchar,YES,13
+DaxBook,Customer,House Ownership,varchar,YES,14
+DaxBook,Customer,Cars Owned,tinyint,YES,15
+DaxBook,Customer,Continent,nvarchar,YES,16
+DaxBook,Customer,City,nvarchar,YES,17
+DaxBook,Customer,State,nvarchar,YES,18
+DaxBook,Customer,CountryRegion,nvarchar,YES,19
+DaxBook,Customer,Address Line 1,nvarchar,YES,20
+DaxBook,Customer,Address Line 2,nvarchar,YES,21
+DaxBook,Customer,Phone,nvarchar,YES,22
+DaxBook,Customer,Date First Purchase,date,YES,23
+DaxBook,Customer,Customer Type,nvarchar,YES,24
+DaxBook,Customer,Company Name,nvarchar,YES,25
+DaxBook,Date,Date,date,YES,1
+DaxBook,Date,DateKey,int,YES,2
+DaxBook,Date,Calendar Year Number,int,NO,3
+DaxBook,Date,Calendar Year,varchar,YES,4
+DaxBook,Date,Calendar Year Quarter Number,int,NO,5
+DaxBook,Date,Calendar Year Quarter,nvarchar,YES,6
+DaxBook,Date,Calendar Year Month Number,int,NO,7
+DaxBook,Date,Calendar Year Month,nvarchar,YES,8
+DaxBook,Date,Month Number,int,YES,9
+DaxBook,Date,Month,nvarchar,NO,10
+DaxBook,Date,Day of Week Number,int,YES,11
+DaxBook,Date,Day of Week,nvarchar,NO,12
+DaxBook,Date,Fiscal Year Number,int,YES,13
+DaxBook,Date,Fiscal Year,varchar,YES,14
+DaxBook,Date,Fiscal Quarter Number,int,YES,15
+DaxBook,Date,Fiscal Quarter,varchar,YES,16
+DaxBook,Date,Fiscal Year Quarter Number,int,YES,17
+DaxBook,Date,Fiscal Year Quarter,varchar,YES,18
+DaxBook,Date,Fiscal Month Number,int,YES,19
+DaxBook,Date,Fiscal Month,nvarchar,NO,20
+DaxBook,Date,Working Day,nvarchar,NO,21
+DaxBook,Date,Is Holiday,int,NO,22
+DaxBook,Date,Holiday Name,nvarchar,NO,23
+DaxBook,Date,Europe Season,nvarchar,YES,24
+DaxBook,Date,North America Season,nvarchar,YES,25
+DaxBook,Date,Asia Season,nvarchar,YES,26
+DaxBook,Delivery Date,Delivery Date,date,YES,1
+DaxBook,Delivery Date,Delivery DateKey,int,YES,2
+DaxBook,Delivery Date,Delivery Year Number,int,NO,3
+DaxBook,Delivery Date,Delivery Year,varchar,YES,4
+DaxBook,Delivery Date,Delivery Year Quarter Number,int,NO,5
+DaxBook,Delivery Date,Delivery Year Quarter,nvarchar,YES,6
+DaxBook,Delivery Date,Delivery Year Month Number,int,NO,7
+DaxBook,Delivery Date,Delivery Year Month,nvarchar,YES,8
+DaxBook,Delivery Date,Delivery Month Number,int,YES,9
+DaxBook,Delivery Date,Delivery Month,nvarchar,NO,10
+DaxBook,Due Date,Due Date,date,YES,1
+DaxBook,Due Date,Due DateKey,int,YES,2
+DaxBook,Due Date,Due Year Number,int,NO,3
+DaxBook,Due Date,Due Year,varchar,YES,4
+DaxBook,Due Date,Due Year Quarter Number,int,NO,5
+DaxBook,Due Date,Due Year Quarter,nvarchar,YES,6
+DaxBook,Due Date,Due Year Month Number,int,NO,7
+DaxBook,Due Date,Due Year Month,nvarchar,YES,8
+DaxBook,Due Date,Due Month Number,int,YES,9
+DaxBook,Due Date,Due Month,nvarchar,NO,10
+DaxBook,Employee,EmployeeKey,int,NO,1
+DaxBook,Employee,ParentEmployeeKey,int,YES,2
+DaxBook,Employee,Name,nvarchar,NO,3
+DaxBook,ExchangeRate,CurrencyKey,int,NO,1
+DaxBook,ExchangeRate,DateKey,datetime,NO,2
+DaxBook,ExchangeRate,AverageRate,float,NO,3
+DaxBook,ExchangeRate,EndOfDayRate,float,NO,4
+DaxBook,Inventory,InventoryKey,int,NO,1
+DaxBook,Inventory,StoreKey,int,NO,2
+DaxBook,Inventory,ProductKey,int,NO,3
+DaxBook,Inventory,CurrencyKey,int,NO,4
+DaxBook,Inventory,Date,date,YES,5
+DaxBook,Inventory,Quantity,int,NO,6
+DaxBook,Inventory,Unit Cost,money,NO,7
+DaxBook,Order Date,Order Date,date,YES,1
+DaxBook,Order Date,Order DateKey,int,YES,2
+DaxBook,Order Date,Order Year Number,int,NO,3
+DaxBook,Order Date,Order Year,varchar,YES,4
+DaxBook,Order Date,Order Year Quarter Number,int,NO,5
+DaxBook,Order Date,Order Year Quarter,nvarchar,YES,6
+DaxBook,Order Date,Order Year Month Number,int,NO,7
+DaxBook,Order Date,Order Year Month,nvarchar,YES,8
+DaxBook,Order Date,Order Month Number,int,YES,9
+DaxBook,Order Date,Order Month,nvarchar,NO,10
+DaxBook,Product,ProductKey,int,NO,1
+DaxBook,Product,Product Code,nvarchar,YES,2
+DaxBook,Product,Product Name,nvarchar,YES,3
+DaxBook,Product,Product Description,nvarchar,YES,4
+DaxBook,Product,ProductSubcategoryKey,int,YES,5
+DaxBook,Product,Manufacturer,nvarchar,YES,6
+DaxBook,Product,Brand,nvarchar,YES,7
+DaxBook,Product,Class,nvarchar,YES,8
+DaxBook,Product,Style,nvarchar,YES,9
+DaxBook,Product,Color,nvarchar,NO,10
+DaxBook,Product,Size,nvarchar,YES,11
+DaxBook,Product,Weight,float,YES,12
+DaxBook,Product,Weight Unit Measure,nvarchar,YES,13
+DaxBook,Product,Stock Type Code,nvarchar,YES,14
+DaxBook,Product,Stock Type,nvarchar,YES,15
+DaxBook,Product,Unit Cost,money,YES,16
+DaxBook,Product,Unit Price,money,YES,17
+DaxBook,Product,Available Date,datetime,YES,18
+DaxBook,Product,Status,nvarchar,YES,19
+DaxBook,Product Category,ProductCategoryKey,int,NO,1
+DaxBook,Product Category,Category Code,nvarchar,YES,2
+DaxBook,Product Category,Category,nvarchar,NO,3
+DaxBook,Product Subcategory,ProductSubcategoryKey,int,NO,1
+DaxBook,Product Subcategory,Subcategory Code,nvarchar,YES,2
+DaxBook,Product Subcategory,Subcategory,nvarchar,NO,3
+DaxBook,Product Subcategory,ProductCategoryKey,int,YES,4
+DaxBook,Promotion,PromotionKey,int,NO,1
+DaxBook,Promotion,Promotion Code,nvarchar,YES,2
+DaxBook,Promotion,Promotion,nvarchar,YES,3
+DaxBook,Promotion,Discount,float,YES,4
+DaxBook,Promotion,Promotion Type,nvarchar,YES,5
+DaxBook,Promotion,Promotion Category,nvarchar,YES,6
+DaxBook,Promotion,Start Date,datetime,NO,7
+DaxBook,Promotion,End Date,datetime,YES,8
+DaxBook,Sales,OnlineSalesKey,int,NO,1
+DaxBook,Sales,StoreKey,int,NO,2
+DaxBook,Sales,ProductKey,int,NO,3
+DaxBook,Sales,PromotionKey,int,NO,4
+DaxBook,Sales,CurrencyKey,int,NO,5
+DaxBook,Sales,CustomerKey,int,NO,6
+DaxBook,Sales,OrderDateKey,int,YES,7
+DaxBook,Sales,DueDateKey,int,YES,8
+DaxBook,Sales,DeliveryDateKey,int,YES,9
+DaxBook,Sales,Order Date,date,YES,10
+DaxBook,Sales,Due Date,date,YES,11
+DaxBook,Sales,Delivery Date,date,YES,12
+DaxBook,Sales,Order Number,nvarchar,NO,13
+DaxBook,Sales,Order Line Number,int,YES,14
+DaxBook,Sales,Quantity,int,YES,15
+DaxBook,Sales,Unit Price,money,YES,16
+DaxBook,Sales,Unit Discount,money,YES,17
+DaxBook,Sales,Unit Cost,money,YES,18
+DaxBook,Sales,Net Price,money,YES,19
+DaxBook,Store,StoreKey,int,NO,1
+DaxBook,Store,GeographyKey,int,NO,2
+DaxBook,Store,Store Manager,int,YES,3
+DaxBook,Store,Store Type,nvarchar,YES,4
+DaxBook,Store,Store Name,nvarchar,NO,5
+DaxBook,Store,Status,nvarchar,NO,6
+DaxBook,Store,Open Date,datetime,NO,7
+DaxBook,Store,Close Date,datetime,YES,8
+DaxBook,Store,Zip Code,nvarchar,YES,9
+DaxBook,Store,Zip Code Extension,nvarchar,YES,10
+DaxBook,Store,Store Phone,nvarchar,YES,11
+DaxBook,Store,StoreFax,nvarchar,YES,12
+DaxBook,Store,Continent,nvarchar,YES,13
+DaxBook,Store,City,nvarchar,YES,14
+DaxBook,Store,State,nvarchar,YES,15
+DaxBook,Store,CountryRegion,nvarchar,YES,16
+DaxBook,Store,Address Line 1,nvarchar,YES,17
+DaxBook,Store,Address Line 2,nvarchar,YES,18
+DaxBook,Store,Close Reason,nvarchar,YES,19
+DaxBook,Store,Employees,int,YES,20
+DaxBook,Store,Selling Area,float,YES,21
+DaxBook,Store,Last Remodel Date,datetime,YES,22
+DaxBook,Store Sales,SalesKey,int,NO,1
+DaxBook,Store Sales,ChannelKey,int,NO,2
+DaxBook,Store Sales,StoreKey,int,NO,3
+DaxBook,Store Sales,ProductKey,int,NO,4
+DaxBook,Store Sales,PromotionKey,int,NO,5
+DaxBook,Store Sales,CurrencyKey,int,NO,6
+DaxBook,Store Sales,Date,date,YES,7
+DaxBook,Store Sales,Quantity,int,NO,8
+DaxBook,Store Sales,Unit Price,money,NO,9
+DaxBook,Store Sales,Unit Cost,money,NO,10
+DaxBook,Store Sales,Discount Quantity,int,YES,11
+DaxBook,Store Sales,Discount Amount,money,YES,12
+DaxBook_Config,FilterRatio,SampleRows_OnlineSales,int,NO,1
+DaxBook_Config,FilterRatio,SampleRows_StoreSales,int,NO,2
+DaxBook_Config,FilterRatio,SampleRows_InventorySales,int,NO,3
+dbo,DimAccount,AccountKey,int,NO,1
+dbo,DimAccount,ParentAccountKey,int,YES,2
+dbo,DimAccount,AccountLabel,nvarchar,YES,3
+dbo,DimAccount,AccountName,nvarchar,YES,4
+dbo,DimAccount,AccountDescription,nvarchar,YES,5
+dbo,DimAccount,AccountType,nvarchar,YES,6
+dbo,DimAccount,Operator,nvarchar,YES,7
+dbo,DimAccount,CustomMembers,nvarchar,YES,8
+dbo,DimAccount,ValueType,nvarchar,YES,9
+dbo,DimAccount,CustomMemberOptions,nvarchar,YES,10
+dbo,DimAccount,ETLLoadID,int,YES,11
+dbo,DimAccount,LoadDate,datetime,YES,12
+dbo,DimAccount,UpdateDate,datetime,YES,13
+dbo,DimChannel,ChannelKey,int,NO,1
+dbo,DimChannel,ChannelLabel,nvarchar,NO,2
+dbo,DimChannel,ChannelName,nvarchar,YES,3
+dbo,DimChannel,ChannelDescription,nvarchar,YES,4
+dbo,DimChannel,ETLLoadID,int,YES,5
+dbo,DimChannel,LoadDate,datetime,YES,6
+dbo,DimChannel,UpdateDate,datetime,YES,7
+dbo,DimCurrency,CurrencyKey,int,NO,1
+dbo,DimCurrency,CurrencyLabel,nvarchar,NO,2
+dbo,DimCurrency,CurrencyName,nvarchar,NO,3
+dbo,DimCurrency,CurrencyDescription,nvarchar,NO,4
+dbo,DimCurrency,ETLLoadID,int,YES,5
+dbo,DimCurrency,LoadDate,datetime,YES,6
+dbo,DimCurrency,UpdateDate,datetime,YES,7
+dbo,DimCustomer,CustomerKey,int,NO,1
+dbo,DimCustomer,GeographyKey,int,NO,2
+dbo,DimCustomer,CustomerLabel,nvarchar,NO,3
+dbo,DimCustomer,Title,nvarchar,YES,4
+dbo,DimCustomer,FirstName,nvarchar,YES,5
+dbo,DimCustomer,MiddleName,nvarchar,YES,6
+dbo,DimCustomer,LastName,nvarchar,YES,7
+dbo,DimCustomer,NameStyle,bit,YES,8
+dbo,DimCustomer,BirthDate,date,YES,9
+dbo,DimCustomer,MaritalStatus,nchar,YES,10
+dbo,DimCustomer,Suffix,nvarchar,YES,11
+dbo,DimCustomer,Gender,nvarchar,YES,12
+dbo,DimCustomer,EmailAddress,nvarchar,YES,13
+dbo,DimCustomer,YearlyIncome,money,YES,14
+dbo,DimCustomer,TotalChildren,tinyint,YES,15
+dbo,DimCustomer,NumberChildrenAtHome,tinyint,YES,16
+dbo,DimCustomer,Education,nvarchar,YES,17
+dbo,DimCustomer,Occupation,nvarchar,YES,18
+dbo,DimCustomer,HouseOwnerFlag,nchar,YES,19
+dbo,DimCustomer,NumberCarsOwned,tinyint,YES,20
+dbo,DimCustomer,AddressLine1,nvarchar,YES,21
+dbo,DimCustomer,AddressLine2,nvarchar,YES,22
+dbo,DimCustomer,Phone,nvarchar,YES,23
+dbo,DimCustomer,DateFirstPurchase,date,YES,24
+dbo,DimCustomer,CustomerType,nvarchar,YES,25
+dbo,DimCustomer,CompanyName,nvarchar,YES,26
+dbo,DimCustomer,ETLLoadID,int,YES,27
+dbo,DimCustomer,LoadDate,datetime,YES,28
+dbo,DimCustomer,UpdateDate,datetime,YES,29
+dbo,DimDate,Datekey,datetime,NO,1
+dbo,DimDate,FullDateLabel,nvarchar,NO,2
+dbo,DimDate,DateDescription,nvarchar,NO,3
+dbo,DimDate,CalendarYear,int,NO,4
+dbo,DimDate,CalendarYearLabel,nvarchar,NO,5
+dbo,DimDate,CalendarHalfYear,int,NO,6
+dbo,DimDate,CalendarHalfYearLabel,nvarchar,NO,7
+dbo,DimDate,CalendarQuarter,int,NO,8
+dbo,DimDate,CalendarQuarterLabel,nvarchar,YES,9
+dbo,DimDate,CalendarMonth,int,NO,10
+dbo,DimDate,CalendarMonthLabel,nvarchar,NO,11
+dbo,DimDate,CalendarWeek,int,NO,12
+dbo,DimDate,CalendarWeekLabel,nvarchar,NO,13
+dbo,DimDate,CalendarDayOfWeek,int,NO,14
+dbo,DimDate,CalendarDayOfWeekLabel,nvarchar,NO,15
+dbo,DimDate,FiscalYear,int,NO,16
+dbo,DimDate,FiscalYearLabel,nvarchar,NO,17
+dbo,DimDate,FiscalHalfYear,int,NO,18
+dbo,DimDate,FiscalHalfYearLabel,nvarchar,NO,19
+dbo,DimDate,FiscalQuarter,int,NO,20
+dbo,DimDate,FiscalQuarterLabel,nvarchar,NO,21
+dbo,DimDate,FiscalMonth,int,NO,22
+dbo,DimDate,FiscalMonthLabel,nvarchar,NO,23
+dbo,DimDate,IsWorkDay,nvarchar,NO,24
+dbo,DimDate,IsHoliday,int,NO,25
+dbo,DimDate,HolidayName,nvarchar,NO,26
+dbo,DimDate,EuropeSeason,nvarchar,YES,27
+dbo,DimDate,NorthAmericaSeason,nvarchar,YES,28
+dbo,DimDate,AsiaSeason,nvarchar,YES,29
+dbo,DimEmployee,EmployeeKey,int,NO,1
+dbo,DimEmployee,ParentEmployeeKey,int,YES,2
+dbo,DimEmployee,FirstName,nvarchar,NO,3
+dbo,DimEmployee,LastName,nvarchar,NO,4
+dbo,DimEmployee,MiddleName,nvarchar,YES,5
+dbo,DimEmployee,Title,nvarchar,YES,6
+dbo,DimEmployee,HireDate,date,YES,7
+dbo,DimEmployee,BirthDate,date,YES,8
+dbo,DimEmployee,EmailAddress,nvarchar,YES,9
+dbo,DimEmployee,Phone,nvarchar,YES,10
+dbo,DimEmployee,MaritalStatus,nchar,YES,11
+dbo,DimEmployee,EmergencyContactName,nvarchar,YES,12
+dbo,DimEmployee,EmergencyContactPhone,nvarchar,YES,13
+dbo,DimEmployee,SalariedFlag,bit,YES,14
+dbo,DimEmployee,Gender,nchar,YES,15
+dbo,DimEmployee,PayFrequency,tinyint,YES,16
+dbo,DimEmployee,BaseRate,money,YES,17
+dbo,DimEmployee,VacationHours,smallint,YES,18
+dbo,DimEmployee,CurrentFlag,bit,NO,19
+dbo,DimEmployee,SalesPersonFlag,bit,NO,20
+dbo,DimEmployee,DepartmentName,nvarchar,YES,21
+dbo,DimEmployee,StartDate,date,YES,22
+dbo,DimEmployee,EndDate,date,YES,23
+dbo,DimEmployee,Status,nvarchar,YES,24
+dbo,DimEmployee,ETLLoadID,int,YES,25
+dbo,DimEmployee,LoadDate,datetime,YES,26
+dbo,DimEmployee,UpdateDate,datetime,YES,27
+dbo,DimEntity,EntityKey,int,NO,1
+dbo,DimEntity,EntityLabel,nvarchar,YES,2
+dbo,DimEntity,ParentEntityKey,int,YES,3
+dbo,DimEntity,ParentEntityLabel,nvarchar,YES,4
+dbo,DimEntity,EntityName,nvarchar,YES,5
+dbo,DimEntity,EntityDescription,nvarchar,YES,6
+dbo,DimEntity,EntityType,nvarchar,YES,7
+dbo,DimEntity,StartDate,datetime,YES,8
+dbo,DimEntity,EndDate,datetime,YES,9
+dbo,DimEntity,Status,nvarchar,YES,10
+dbo,DimEntity,ETLLoadID,int,YES,11
+dbo,DimEntity,LoadDate,datetime,YES,12
+dbo,DimEntity,UpdateDate,datetime,YES,13
+dbo,DimGeography,GeographyKey,int,NO,1
+dbo,DimGeography,GeographyType,nvarchar,NO,2
+dbo,DimGeography,ContinentName,nvarchar,NO,3
+dbo,DimGeography,CityName,nvarchar,YES,4
+dbo,DimGeography,StateProvinceName,nvarchar,YES,5
+dbo,DimGeography,RegionCountryName,nvarchar,YES,6
+dbo,DimGeography,Geometry,geometry,YES,7
+dbo,DimGeography,ETLLoadID,int,YES,8
+dbo,DimGeography,LoadDate,datetime,YES,9
+dbo,DimGeography,UpdateDate,datetime,YES,10
+dbo,DimMachine,MachineKey,int,NO,1
+dbo,DimMachine,MachineLabel,nvarchar,YES,2
+dbo,DimMachine,StoreKey,int,NO,3
+dbo,DimMachine,MachineType,nvarchar,NO,4
+dbo,DimMachine,MachineName,nvarchar,NO,5
+dbo,DimMachine,MachineDescription,nvarchar,NO,6
+dbo,DimMachine,VendorName,nvarchar,NO,7
+dbo,DimMachine,MachineOS,nvarchar,NO,8
+dbo,DimMachine,MachineSource,nvarchar,NO,9
+dbo,DimMachine,MachineHardware,nvarchar,YES,10
+dbo,DimMachine,MachineSoftware,nvarchar,NO,11
+dbo,DimMachine,Status,nvarchar,NO,12
+dbo,DimMachine,ServiceStartDate,datetime,NO,13
+dbo,DimMachine,DecommissionDate,datetime,YES,14
+dbo,DimMachine,LastModifiedDate,datetime,YES,15
+dbo,DimMachine,ETLLoadID,int,YES,16
+dbo,DimMachine,LoadDate,datetime,YES,17
+dbo,DimMachine,UpdateDate,datetime,YES,18
+dbo,DimOutage,OutageKey,int,NO,1
+dbo,DimOutage,OutageLabel,nvarchar,NO,2
+dbo,DimOutage,OutageName,nvarchar,NO,3
+dbo,DimOutage,OutageDescription,nvarchar,NO,4
+dbo,DimOutage,OutageType,nvarchar,NO,5
+dbo,DimOutage,OutageTypeDescription,nvarchar,NO,6
+dbo,DimOutage,OutageSubType,nvarchar,NO,7
+dbo,DimOutage,OutageSubTypeDescription,nvarchar,NO,8
+dbo,DimOutage,ETLLoadID,int,YES,9
+dbo,DimOutage,LoadDate,datetime,YES,10
+dbo,DimOutage,UpdateDate,datetime,YES,11
+dbo,DimProduct,ProductKey,int,NO,1
+dbo,DimProduct,ProductLabel,nvarchar,YES,2
+dbo,DimProduct,ProductName,nvarchar,YES,3
+dbo,DimProduct,ProductDescription,nvarchar,YES,4
+dbo,DimProduct,ProductSubcategoryKey,int,YES,5
+dbo,DimProduct,Manufacturer,nvarchar,YES,6
+dbo,DimProduct,BrandName,nvarchar,YES,7
+dbo,DimProduct,ClassID,nvarchar,YES,8
+dbo,DimProduct,ClassName,nvarchar,YES,9
+dbo,DimProduct,StyleID,nvarchar,YES,10
+dbo,DimProduct,StyleName,nvarchar,YES,11
+dbo,DimProduct,ColorID,nvarchar,YES,12
+dbo,DimProduct,ColorName,nvarchar,NO,13
+dbo,DimProduct,Size,nvarchar,YES,14
+dbo,DimProduct,SizeRange,nvarchar,YES,15
+dbo,DimProduct,SizeUnitMeasureID,nvarchar,YES,16
+dbo,DimProduct,Weight,float,YES,17
+dbo,DimProduct,WeightUnitMeasureID,nvarchar,YES,18
+dbo,DimProduct,UnitOfMeasureID,nvarchar,YES,19
+dbo,DimProduct,UnitOfMeasureName,nvarchar,YES,20
+dbo,DimProduct,StockTypeID,nvarchar,YES,21
+dbo,DimProduct,StockTypeName,nvarchar,YES,22
+dbo,DimProduct,UnitCost,money,YES,23
+dbo,DimProduct,UnitPrice,money,YES,24
+dbo,DimProduct,AvailableForSaleDate,datetime,YES,25
+dbo,DimProduct,StopSaleDate,datetime,YES,26
+dbo,DimProduct,Status,nvarchar,YES,27
+dbo,DimProduct,ImageURL,nvarchar,YES,28
+dbo,DimProduct,ProductURL,nvarchar,YES,29
+dbo,DimProduct,ETLLoadID,int,YES,30
+dbo,DimProduct,LoadDate,datetime,YES,31
+dbo,DimProduct,UpdateDate,datetime,YES,32
+dbo,DimProductCategory,ProductCategoryKey,int,NO,1
+dbo,DimProductCategory,ProductCategoryLabel,nvarchar,YES,2
+dbo,DimProductCategory,ProductCategoryName,nvarchar,NO,3
+dbo,DimProductCategory,ProductCategoryDescription,nvarchar,NO,4
+dbo,DimProductCategory,ETLLoadID,int,YES,5
+dbo,DimProductCategory,LoadDate,datetime,YES,6
+dbo,DimProductCategory,UpdateDate,datetime,YES,7
+dbo,DimProductSubcategory,ProductSubcategoryKey,int,NO,1
+dbo,DimProductSubcategory,ProductSubcategoryLabel,nvarchar,YES,2
+dbo,DimProductSubcategory,ProductSubcategoryName,nvarchar,NO,3
+dbo,DimProductSubcategory,ProductSubcategoryDescription,nvarchar,YES,4
+dbo,DimProductSubcategory,ProductCategoryKey,int,YES,5
+dbo,DimProductSubcategory,ETLLoadID,int,YES,6
+dbo,DimProductSubcategory,LoadDate,datetime,YES,7
+dbo,DimProductSubcategory,UpdateDate,datetime,YES,8
+dbo,DimPromotion,PromotionKey,int,NO,1
+dbo,DimPromotion,PromotionLabel,nvarchar,YES,2
+dbo,DimPromotion,PromotionName,nvarchar,YES,3
+dbo,DimPromotion,PromotionDescription,nvarchar,YES,4
+dbo,DimPromotion,DiscountPercent,float,YES,5
+dbo,DimPromotion,PromotionType,nvarchar,YES,6
+dbo,DimPromotion,PromotionCategory,nvarchar,YES,7
+dbo,DimPromotion,StartDate,datetime,NO,8
+dbo,DimPromotion,EndDate,datetime,YES,9
+dbo,DimPromotion,MinQuantity,int,YES,10
+dbo,DimPromotion,MaxQuantity,int,YES,11
+dbo,DimPromotion,ETLLoadID,int,YES,12
+dbo,DimPromotion,LoadDate,datetime,YES,13
+dbo,DimPromotion,UpdateDate,datetime,YES,14
+dbo,DimSalesTerritory,SalesTerritoryKey,int,NO,1
+dbo,DimSalesTerritory,GeographyKey,int,NO,2
+dbo,DimSalesTerritory,SalesTerritoryLabel,nvarchar,YES,3
+dbo,DimSalesTerritory,SalesTerritoryName,nvarchar,NO,4
+dbo,DimSalesTerritory,SalesTerritoryRegion,nvarchar,NO,5
+dbo,DimSalesTerritory,SalesTerritoryCountry,nvarchar,NO,6
+dbo,DimSalesTerritory,SalesTerritoryGroup,nvarchar,YES,7
+dbo,DimSalesTerritory,SalesTerritoryLevel,nvarchar,YES,8
+dbo,DimSalesTerritory,SalesTerritoryManager,int,YES,9
+dbo,DimSalesTerritory,StartDate,datetime,YES,10
+dbo,DimSalesTerritory,EndDate,datetime,YES,11
+dbo,DimSalesTerritory,Status,nvarchar,YES,12
+dbo,DimSalesTerritory,ETLLoadID,int,YES,13
+dbo,DimSalesTerritory,LoadDate,datetime,YES,14
+dbo,DimSalesTerritory,UpdateDate,datetime,YES,15
+dbo,DimScenario,ScenarioKey,int,NO,1
+dbo,DimScenario,ScenarioLabel,nvarchar,NO,2
+dbo,DimScenario,ScenarioName,nvarchar,YES,3
+dbo,DimScenario,ScenarioDescription,nvarchar,YES,4
+dbo,DimScenario,ETLLoadID,int,YES,5
+dbo,DimScenario,LoadDate,datetime,YES,6
+dbo,DimScenario,UpdateDate,datetime,YES,7
+dbo,DimStore,StoreKey,int,NO,1
+dbo,DimStore,GeographyKey,int,NO,2
+dbo,DimStore,StoreManager,int,YES,3
+dbo,DimStore,StoreType,nvarchar,YES,4
+dbo,DimStore,StoreName,nvarchar,NO,5
+dbo,DimStore,StoreDescription,nvarchar,NO,6
+dbo,DimStore,Status,nvarchar,NO,7
+dbo,DimStore,OpenDate,datetime,NO,8
+dbo,DimStore,CloseDate,datetime,YES,9
+dbo,DimStore,EntityKey,int,YES,10
+dbo,DimStore,ZipCode,nvarchar,YES,11
+dbo,DimStore,ZipCodeExtension,nvarchar,YES,12
+dbo,DimStore,StorePhone,nvarchar,YES,13
+dbo,DimStore,StoreFax,nvarchar,YES,14
+dbo,DimStore,AddressLine1,nvarchar,YES,15
+dbo,DimStore,AddressLine2,nvarchar,YES,16
+dbo,DimStore,CloseReason,nvarchar,YES,17
+dbo,DimStore,EmployeeCount,int,YES,18
+dbo,DimStore,SellingAreaSize,float,YES,19
+dbo,DimStore,LastRemodelDate,datetime,YES,20
+dbo,DimStore,GeoLocation,geography,YES,21
+dbo,DimStore,Geometry,geometry,YES,22
+dbo,DimStore,ETLLoadID,int,YES,23
+dbo,DimStore,LoadDate,datetime,YES,24
+dbo,DimStore,UpdateDate,datetime,YES,25
+dbo,FactExchangeRate,ExchangeRateKey,int,NO,1
+dbo,FactExchangeRate,CurrencyKey,int,NO,2
+dbo,FactExchangeRate,DateKey,datetime,NO,3
+dbo,FactExchangeRate,AverageRate,float,NO,4
+dbo,FactExchangeRate,EndOfDayRate,float,NO,5
+dbo,FactExchangeRate,ETLLoadID,int,YES,6
+dbo,FactExchangeRate,LoadDate,datetime,YES,7
+dbo,FactExchangeRate,UpdateDate,datetime,YES,8
+dbo,FactInventory,InventoryKey,int,NO,1
+dbo,FactInventory,DateKey,datetime,NO,2
+dbo,FactInventory,StoreKey,int,NO,3
+dbo,FactInventory,ProductKey,int,NO,4
+dbo,FactInventory,CurrencyKey,int,NO,5
+dbo,FactInventory,OnHandQuantity,int,NO,6
+dbo,FactInventory,OnOrderQuantity,int,NO,7
+dbo,FactInventory,SafetyStockQuantity,int,YES,8
+dbo,FactInventory,UnitCost,money,NO,9
+dbo,FactInventory,DaysInStock,int,YES,10
+dbo,FactInventory,MinDayInStock,int,YES,11
+dbo,FactInventory,MaxDayInStock,int,YES,12
+dbo,FactInventory,Aging,int,YES,13
+dbo,FactInventory,ETLLoadID,int,YES,14
+dbo,FactInventory,LoadDate,datetime,YES,15
+dbo,FactInventory,UpdateDate,datetime,YES,16
+dbo,FactITMachine,ITMachinekey,int,NO,1
+dbo,FactITMachine,MachineKey,int,NO,2
+dbo,FactITMachine,Datekey,datetime,NO,3
+dbo,FactITMachine,CostAmount,money,YES,4
+dbo,FactITMachine,CostType,nvarchar,NO,5
+dbo,FactITMachine,ETLLoadID,int,YES,6
+dbo,FactITMachine,LoadDate,datetime,YES,7
+dbo,FactITMachine,UpdateDate,datetime,YES,8
+dbo,FactITSLA,ITSLAkey,int,NO,1
+dbo,FactITSLA,DateKey,datetime,NO,2
+dbo,FactITSLA,StoreKey,int,NO,3
+dbo,FactITSLA,MachineKey,int,NO,4
+dbo,FactITSLA,OutageKey,int,NO,5
+dbo,FactITSLA,OutageStartTime,datetime,NO,6
+dbo,FactITSLA,OutageEndTime,datetime,NO,7
+dbo,FactITSLA,DownTime,int,NO,8
+dbo,FactITSLA,ETLLoadID,int,YES,9
+dbo,FactITSLA,LoadDate,datetime,YES,10
+dbo,FactITSLA,UpdateDate,datetime,YES,11
+dbo,FactOnlineSales,OnlineSalesKey,int,NO,1
+dbo,FactOnlineSales,DateKey,datetime,NO,2
+dbo,FactOnlineSales,StoreKey,int,NO,3
+dbo,FactOnlineSales,ProductKey,int,NO,4
+dbo,FactOnlineSales,PromotionKey,int,NO,5
+dbo,FactOnlineSales,CurrencyKey,int,NO,6
+dbo,FactOnlineSales,CustomerKey,int,NO,7
+dbo,FactOnlineSales,SalesOrderNumber,nvarchar,NO,8
+dbo,FactOnlineSales,SalesOrderLineNumber,int,YES,9
+dbo,FactOnlineSales,SalesQuantity,int,NO,10
+dbo,FactOnlineSales,SalesAmount,money,NO,11
+dbo,FactOnlineSales,ReturnQuantity,int,NO,12
+dbo,FactOnlineSales,ReturnAmount,money,YES,13
+dbo,FactOnlineSales,DiscountQuantity,int,YES,14
+dbo,FactOnlineSales,DiscountAmount,money,YES,15
+dbo,FactOnlineSales,TotalCost,money,NO,16
+dbo,FactOnlineSales,UnitCost,money,YES,17
+dbo,FactOnlineSales,UnitPrice,money,YES,18
+dbo,FactOnlineSales,ETLLoadID,int,YES,19
+dbo,FactOnlineSales,LoadDate,datetime,YES,20
+dbo,FactOnlineSales,UpdateDate,datetime,YES,21
+dbo,FactSales,SalesKey,int,NO,1
+dbo,FactSales,DateKey,datetime,NO,2
+dbo,FactSales,channelKey,int,NO,3
+dbo,FactSales,StoreKey,int,NO,4
+dbo,FactSales,ProductKey,int,NO,5
+dbo,FactSales,PromotionKey,int,NO,6
+dbo,FactSales,CurrencyKey,int,NO,7
+dbo,FactSales,UnitCost,money,NO,8
+dbo,FactSales,UnitPrice,money,NO,9
+dbo,FactSales,SalesQuantity,int,NO,10
+dbo,FactSales,ReturnQuantity,int,NO,11
+dbo,FactSales,ReturnAmount,money,YES,12
+dbo,FactSales,DiscountQuantity,int,YES,13
+dbo,FactSales,DiscountAmount,money,YES,14
+dbo,FactSales,TotalCost,money,NO,15
+dbo,FactSales,SalesAmount,money,NO,16
+dbo,FactSales,ETLLoadID,int,YES,17
+dbo,FactSales,LoadDate,datetime,YES,18
+dbo,FactSales,UpdateDate,datetime,YES,19
+dbo,FactSalesQuota,SalesQuotaKey,int,NO,1
+dbo,FactSalesQuota,ChannelKey,int,NO,2
+dbo,FactSalesQuota,StoreKey,int,NO,3
+dbo,FactSalesQuota,ProductKey,int,NO,4
+dbo,FactSalesQuota,DateKey,datetime,NO,5
+dbo,FactSalesQuota,CurrencyKey,int,NO,6
+dbo,FactSalesQuota,ScenarioKey,int,NO,7
+dbo,FactSalesQuota,SalesQuantityQuota,money,NO,8
+dbo,FactSalesQuota,SalesAmountQuota,money,NO,9
+dbo,FactSalesQuota,GrossMarginQuota,money,NO,10
+dbo,FactSalesQuota,ETLLoadID,int,YES,11
+dbo,FactSalesQuota,LoadDate,datetime,YES,12
+dbo,FactSalesQuota,UpdateDate,datetime,YES,13
+dbo,FactStrategyPlan,StrategyPlanKey,int,NO,1
+dbo,FactStrategyPlan,Datekey,datetime,NO,2
+dbo,FactStrategyPlan,EntityKey,int,NO,3
+dbo,FactStrategyPlan,ScenarioKey,int,NO,4
+dbo,FactStrategyPlan,AccountKey,int,NO,5
+dbo,FactStrategyPlan,CurrencyKey,int,NO,6
+dbo,FactStrategyPlan,ProductCategoryKey,int,YES,7
+dbo,FactStrategyPlan,Amount,money,NO,8
+dbo,FactStrategyPlan,ETLLoadID,int,YES,9
+dbo,FactStrategyPlan,LoadDate,datetime,YES,10
+dbo,FactStrategyPlan,UpdateDate,datetime,YES,11
+dbo,Sales_persisted,SalesID,int,NO,1
+dbo,Sales_persisted,ProductName,varchar,YES,2
+dbo,Sales_persisted,Quantity,int,YES,3
+dbo,Sales_persisted,UnitPrice,decimal,YES,4
+dbo,Sales_persisted,TotalAmount,decimal,YES,5
+dbo,sysdiagrams,name,nvarchar,NO,1
+dbo,sysdiagrams,principal_id,int,NO,2
+dbo,sysdiagrams,diagram_id,int,NO,3
+dbo,sysdiagrams,version,int,YES,4
+dbo,sysdiagrams,definition,varbinary,YES,5
+dbo,V_Customer,CustomerKey,int,NO,1
+dbo,V_Customer,Age,int,YES,2
+dbo,V_Customer,MaritalStatus,nchar,YES,3
+dbo,V_Customer,Gender,nvarchar,YES,4
+dbo,V_Customer,YearlyIncome,money,YES,5
+dbo,V_Customer,TotalChildren,tinyint,YES,6
+dbo,V_Customer,NumberChildrenAtHome,tinyint,YES,7
+dbo,V_Customer,Education,nvarchar,YES,8
+dbo,V_Customer,HouseOwnerFlag,nchar,YES,9
+dbo,V_Customer,NumberCarsOwned,tinyint,YES,10
+dbo,V_Customer,Consumption,money,YES,11
+dbo,V_CustomerOrders,ProductCategoryName,nvarchar,NO,1
+dbo,V_CustomerOrders,ProductSubcategory,nvarchar,NO,2
+dbo,V_CustomerOrders,Product,nvarchar,YES,3
+dbo,V_CustomerOrders,CustomerKey,int,NO,4
+dbo,V_CustomerOrders,Region,nvarchar,YES,5
+dbo,V_CustomerOrders,Age,int,YES,6
+dbo,V_CustomerOrders,IncomeGroup,varchar,NO,7
+dbo,V_CustomerOrders,CalendarYear,int,NO,8
+dbo,V_CustomerOrders,FiscalYear,int,NO,9
+dbo,V_CustomerOrders,Month,int,NO,10
+dbo,V_CustomerOrders,OrderNumber,nvarchar,NO,11
+dbo,V_CustomerOrders,LineNumber,int,YES,12
+dbo,V_CustomerOrders,Quantity,int,NO,13
+dbo,V_CustomerOrders,Amount,money,NO,14
+dbo,V_CustomerPromotion,CustomerKey,int,NO,1
+dbo,V_CustomerPromotion,Age,int,YES,2
+dbo,V_CustomerPromotion,MaritalStatus,nchar,YES,3
+dbo,V_CustomerPromotion,Gender,nvarchar,YES,4
+dbo,V_CustomerPromotion,YearlyIncome,money,YES,5
+dbo,V_CustomerPromotion,TotalChildren,tinyint,YES,6
+dbo,V_CustomerPromotion,NumberChildrenAtHome,tinyint,YES,7
+dbo,V_CustomerPromotion,Education,nvarchar,YES,8
+dbo,V_CustomerPromotion,HouseOwnerFlag,nchar,YES,9
+dbo,V_CustomerPromotion,NumberCarsOwned,tinyint,YES,10
+dbo,V_CustomerPromotion,PromotionName,nvarchar,YES,11
+dbo,V_CustomerPromotion,PromotionType,nvarchar,YES,12
+dbo,V_CustomerPromotion,ProductKey,int,NO,13
+dbo,V_CustomerPromotion,PromotionKey,int,NO,14
+dbo,V_OnlineSalesOrder,OrderNumber,nvarchar,NO,1
+dbo,V_OnlineSalesOrder,CustomerKey,int,NO,2
+dbo,V_OnlineSalesOrder,Region,nvarchar,YES,3
+dbo,V_OnlineSalesOrder,IncomeGroup,varchar,NO,4
+dbo,V_OnlineSalesOrderDetail,OrderNumber,nvarchar,NO,1
+dbo,V_OnlineSalesOrderDetail,LineNumber,int,YES,2
+dbo,V_OnlineSalesOrderDetail,Product,nvarchar,YES,3
+dbo,V_ProductForecast,CalendarMonth,int,NO,1
+dbo,V_ProductForecast,ReportDate,datetime,YES,2
+dbo,V_ProductForecast,ProductCategoryName,nvarchar,NO,3
+dbo,V_ProductForecast,SalesQuantity,int,YES,4
+dbo,V_ProductForecast,SalesAmount,money,YES,5
